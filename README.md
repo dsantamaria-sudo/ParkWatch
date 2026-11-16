@@ -2,7 +2,7 @@
 
 End-to-end MLOps system that tells you which spots in a car park are free, using photos from an ESP32 camera. The whole loop runs by itself every night on Azure ML: the camera captures, the model pre-annotates, I review the labels in Label Studio, it retrains, and the best model gets promoted.
 
-*Current model*: 98.6% accurate (macro F1 0.984) on entire days it has never seen. I trained it on 27,000 labelled crops from 24 days of photos.
+*Current model*: 98.6% accurate (macro F1 0.984) on entire days it has never seen. I trained it on 29,000 labelled crops from 26 days of photos.
 
 *Stack*: ESP32-S3 + OV5640 · Raspberry Pi (FastAPI) · Azure Blob · Label Studio · Azure ML (pipelines, schedules, model registry) · MLflow · PyTorch · OpenCV · Bicep
 
@@ -142,15 +142,15 @@ The current champion gets **98.6 % of the spots right** (macro F1 0.984).
 | --- | --- | --- |
 | p01 | 98.3 % | 924 |
 | p02 | 100 % | 912 |
-| p03 | 99.1 % | 917 |
+| p03 | 99.2 % | 917 |
 | p04 | 95.8 % | 874 |
 | p05 | 99.8 % | 871 |
 
 | Image quality | Accuracy | Crops |
 | --- | --- | --- |
-| Good | 99.3 % | 3,211 |
+| Good | 99.2 % | 3,211 |
 | Low contrast | 97.9 % | 947 |
-| Dark | 94.4 % | 340 |
+| Dark | 95.3 % | 340 |
 
 ## Repository
 
